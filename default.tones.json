@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "name": "標準トーン",
+  "defaultToneId": "medium",
+  "tones": [
+    {
+      "id": "light",
+      "pattern": "round-dot",
+      "color": "#007C91",
+      "number": 1,
+      "label": "薄い丸網",
+      "density": 0.1,
+      "lpi": 12,
+      "angle": 45
+    },
+    {
+      "id": "medium",
+      "pattern": "round-dot",
+      "color": "#5939AD",
+      "number": 2,
+      "label": "標準の丸網",
+      "density": 0.2,
+      "lpi": 12,
+      "angle": 45
+    },
+    {
+      "id": "dark",
+      "pattern": "round-dot",
+      "color": "#B83B17",
+      "number": 3,
+      "label": "濃い丸網",
+      "density": 0.35,
+      "lpi": 12,
+      "angle": 45
+    },
+    {
+      "id": "fine",
+      "pattern": "round-dot",
+      "color": "#257845",
+      "number": 4,
+      "label": "細かい丸網",
+      "density": 0.2,
+      "lpi": 16,
+      "angle": 45
+    }
+  ]
+}
